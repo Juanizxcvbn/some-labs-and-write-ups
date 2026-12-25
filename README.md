@@ -1,8 +1,3 @@
-<img width="480" height="270" alt="gif-footer gif" src="https://github.com/user-attachments/assets/9d214547-2ab4-4b82-ad12-15df368e5d09" />
-# 🛡️ Labs & Write-ups
-<img width="959" height="533" alt="image" src="https://github.com/user-attachments/assets/57e0065d-8ebf-4a21-9868-e9e206e7b98c" />
-<img width="944" height="678" alt="image" src="https://github.com/user-attachments/assets/7645a1b4-cd09-4629-a72a-40a2346d8866" />
-
 Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox, TryHackMe, eJPTv2, PNPT y máquinas propias.
 
 ![HTB](https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
