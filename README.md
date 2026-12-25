@@ -94,7 +94,10 @@ Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox,
 <img width="689" height="482" alt="image" src="https://github.com/user-attachments/assets/32a0220d-553e-4b34-83e6-6a60af9bc396" />
 <img width="666" height="273" alt="image" src="https://github.com/user-attachments/assets/4a69d977-3059-46bd-b098-021cb26e76d2" />
 <img width="675" height="370" alt="image" src="https://github.com/user-attachments/assets/212cad33-346c-42f6-b467-12fa12d92478" />
-
+<img width="1038" height="647" alt="image" src="https://github.com/user-attachments/assets/58825961-2b59-4967-88a1-e75fc6f43d17" />
+<img width="675" height="462" alt="image" src="https://github.com/user-attachments/assets/45deb782-c4cd-4e7c-add6-1f8ed15d3f5d" />
+<img width="726" height="755" alt="image" src="https://github.com/user-attachments/assets/d6adfbce-60ee-4c74-860b-0115e1890464" />
+etc. entre mas pase el tiempo mi conocimiento aumenta (the more time passes my knowledge increases)
 
 ---
 
