@@ -102,5 +102,5 @@ GitHub: [@Juanizxcvbn](https://github.com/Juanizxcvbn)
 
 *Hecho con 🧠 y mucho ☕*
 <p align="center">
-  <img src="assets/gif-footer.gif" alt="Cyber GIF" width="600">
+  <img width="480" height="270" alt="gif-footer gif" src="https://github.com/user-attachments/assets/9d214547-2ab4-4b82-ad12-15df368e5d09" />
 </p>
