@@ -1,6 +1,3 @@
-# some-labs-and-write-ups
-Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox, TryHackMe, eJPTv2, PNPT y máquinas propias.
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 # 🛡️ Labs & Write-ups
 
 Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox, TryHackMe, eJPTv2, PNPT y máquinas propias.
@@ -14,26 +11,68 @@ Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox,
 
 ---
 
-## 📊 Máquinas resueltas
+## 📓 Mis notas completas y capturas en Notion
 
-| Máquina | Plataforma | OS | Dificultad | Categoría | Estado | Fecha | Writeup |
-|---|---|---|---|---|---|---|---|
-| Jerry | HTB | Windows | Easy | Intro to Red Team | ✅ | 15/10/2025 | [Ver](hackthebox/easy/jerry-windows/) |
-| Blue | HTB | Windows | Easy | Labs Random | ✅ | 18/10/2025 | [Ver](hackthebox/easy/blue-windows/) |
-| Devvortex | HTB | Linux | Easy | Intro to Red Team | ✅ | 03/10/2025 | [Ver](hackthebox/easy/devvortex-linux/) |
-| Sau | HTB | Linux | Easy | Intro to Red Team | ✅ | 20/10/2025 | [Ver](hackthebox/easy/sau-linux/) |
-| Lame | HTB | Linux | Very Easy | Labs Random | ✅ | 19/10/2025 | [Ver](hackthebox/easy/lame-linux/) |
-| Bashed | HTB | Linux | Easy | Labs Random | ✅ | 21/10/2025 | [Ver](hackthebox/easy/bashed-linux/) |
-| Mirai | HTB | Linux | Easy | Labs Random | ✅ | 15/10/2025 | [Ver](hackthebox/easy/mirai-linux/) |
-| Armageddon | HTB | Linux | Easy | Labs Random | ✅ | 07/11/2025 | [Ver](hackthebox/easy/armageddon-linux/) |
-| Optimum | HTB | Windows | Easy | Labs Random | ✅ | 30/10/2025 | [Ver](hackthebox/easy/optimum-windows/) |
-| Shocker | HTB | Linux | Easy | Labs Random | ✅ | 20/10/2025 | [Ver](hackthebox/easy/shocker-linux/) |
-| Orion | HTB | Linux | Easy | Labs Random | ✅ | 20/10/2025 | [Ver](hackthebox/easy/orion-linux/) |
-| Retro | HTB | Windows | Easy | Labs Random | ✅ | 19/10/2025 | [Ver](hackthebox/easy/retro-windows/) |
-| Devel | HTB | Windows | Easy | Labs Random | ✅ | 18/10/2025 | [Ver](hackthebox/easy/devel-windows/) |
-| Nexus | HTB | Linux | — | eJPTv2 | ✅ | 15/10/2025 | [Ver](labs-random/ejptv2/nexus/) |
-| Kenobi | THM | Linux | Easy | — | ✅ | — | [Ver](tryhackme/kenobi/) |
-| Rick y Morty | THM | Linux | Easy | — | ✅ | — | [Ver](tryhackme/rick-y-morty/) |
+[![Notion Labs & Random](https://img.shields.io/badge/📓_Labs_/_eJPTv2_/_PNPT-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link)
+
+[![Notion Starting Point](https://img.shields.io/badge/📓_HTB_Starting_Point-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/hack-the-box-lab-puntos-point-3bbeb819e12b8013bbe9f6792143e0ac?source=copy_link)
+
+---
+
+## 🟢 HackTheBox — Starting Point
+
+| Máquina | Tier / Categoría | OS | Dificultad | Estado |
+|---|---|---|---|---|
+| Explosion | Tier 0 | — | Very Easy | ✅ |
+| Preignition | Tier 0 | Linux | Very Easy | ✅ |
+| Redeemer | Tier 0 | Linux | Very Easy | ✅ |
+| Mongod | Tier 0 | Linux | Very Easy | ✅ |
+| Appointment | Fundamental Exploitations | Linux | Very Easy | ✅ |
+| Sequel / Sequel-2 | Fundamental Exploitations | Linux | Very Easy | ✅ |
+| Crocodile | Fundamental Exploitations | Linux | Tier I | ✅ |
+| Responder | Fundamental Exploitations | Windows | Very Easy | ✅ |
+| Pennyworth | Fundamental Exploitations | Linux | Very Easy | ✅ |
+| Tactics | Fundamental Exploitations | Windows | Very Easy | ✅ |
+| Ignition | Fundamental Exploitations | Linux | Very Easy | ✅ |
+| Bike | Fundamental Exploitations | Linux | Very Easy | ✅ |
+| Funnel | Fundamental Exploitations | Linux | Very Easy | ✅ |
+| Three | Fundamental Exploitations | Linux | Very Easy | ✅ |
+| Included | Tier 2 — Multi-Step | Linux | Very Easy | ✅ |
+| Oopsie | Tier 2 — Multi-Step | Linux | Very Easy | ✅ |
+| Archetype | Tier 2 — Multi-Step | Windows | Muy Fácil | ✅ |
+| Unified | Tier 2 — Multi-Step | Linux | Very Easy | ✅ |
+
+> 📓 [Ver todas en Notion](https://app.notion.com/p/hack-the-box-lab-puntos-point-3bbeb819e12b8013bbe9f6792143e0ac?source=copy_link)
+
+---
+
+## 🔴 HackTheBox — Labs Random / Intro to Red Team
+
+| Máquina | OS | Dificultad | Categoría | Fecha | Notion / Writeup |
+|---|---|---|---|---|---|
+| Jerry | Windows | Easy | Intro to Red Team | 15/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Blue | Windows | Easy | Labs Random | 18/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Devvortex | Linux | Easy | Intro to Red Team | 03/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Sau | Linux | Easy | Intro to Red Team | 20/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Lame | Linux | Very Easy | Labs Random | 19/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Bashed | Linux | Easy | Labs Random | 21/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Mirai | Linux | Easy | Labs Random | 15/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Armageddon | Linux | Easy | Labs Random | 07/11/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Optimum | Windows | Easy | Labs Random | 30/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Shocker | Linux | Easy | Labs Random | 20/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Orion | Linux | Easy | Labs Random | 20/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Retro | Windows | Easy | Active Directory | 19/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Devel | Windows | Easy | Labs Random | 18/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+| Nexus | Linux | — | eJPTv2 | 15/10/2025 | [📓](https://app.notion.com/p/LABS-RANDOMS-EJPTV-PNPT-3faeb819e12b807290f9cec299e1f8cb?source=copy_link) |
+
+---
+
+## 🟣 TryHackMe
+
+| Máquina | OS | Dificultad | Estado |
+|---|---|---|---|
+| Kenobi | Linux | Easy | ✅ |
+| Rick y Morty | Linux | Easy | ✅ |
 
 ---
 
@@ -41,29 +80,16 @@ Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox,
 .
 ├── README.md
 ├── plantilla/
+│ ├── notion-links.md
 │ └── writeup-template.md
 ├── hackthebox/
+│ ├── starting-point/
 │ ├── easy/
-│ │ ├── jerry-windows/
-│ │ ├── blue-windows/
-│ │ └── ...
 │ └── medium/
 ├── labs-random/
 │ └── ejptv2/
-│ └── nexus/
 ├── tryhackme/
-│ ├── kenobi/
-│ └── rick-y-morty/
 └── propias/
-
----
-
-## 🧩 Cómo agregar una nueva máquina
-
-1. Crear carpeta `plataforma/dificultad/nombre-maquina/`
-2. Copiar la plantilla de `plantilla/writeup-template.md` como `README.md`
-3. Completar los datos
-4. Agregar fila en la tabla de arriba
 
 ---
 
