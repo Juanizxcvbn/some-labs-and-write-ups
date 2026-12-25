@@ -69,6 +69,35 @@ Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox,
 
 ---
 
+## 🔵 Blue Team / Detección y Defensa
+
+![Blue Team](https://img.shields.io/badge/Blue%20Team-Defense-1E90FF?style=for-the-badge&logo=shield&logoColor=white)
+![CDSA Prep](https://img.shields.io/badge/CDSA-Preparation-4B0082?style=for-the-badge)
+
+| Lab / Máquina | Categoría | Dificultad | Estado |
+|---|---|---|---|
+| Brutus | Intro to Blue Team | Very Easy | ✅ |
+| BFT | Intro to Blue Team | Very Easy | ⏳ |
+| Unit42 | Intro to Blue Team / CDSA Prep | Very Easy | ✅ |
+| Hike-to | Intro to Blue Team | Easy | ⏳ |
+| Meerkat | Intro to Blue Team | Easy | ⏳ |
+| Litter | Intro to Blue Team | Easy | ⏳ |
+| LogJammer | Intro to Blue Team / CDSA Prep | Easy | ✅ |
+| Campfire-1 | Detecting Active Directory Attacks / CDSA Prep | Very Easy | ✅ |
+| Campfire-2 | Detecting Active Directory Attacks | Very Easy | ✅ |
+| Noxious | Detecting Active Directory Attacks | Very Easy | ✅ |
+| Recollection | CDSA Preparation | Easy | ⏳ |
+| RogueOne | CDSA Preparation | Easy | ⏳ |
+
+> 🛡️ **Enfoque:** análisis de logs, detección de ataques en Active Directory, threat hunting y respuesta defensiva.
+> 🎓 **CDSA Prep:** preparación para la certificación *Certified Defensive Security Analyst*.
+<img width="689" height="482" alt="image" src="https://github.com/user-attachments/assets/32a0220d-553e-4b34-83e6-6a60af9bc396" />
+<img width="666" height="273" alt="image" src="https://github.com/user-attachments/assets/4a69d977-3059-46bd-b098-021cb26e76d2" />
+<img width="675" height="370" alt="image" src="https://github.com/user-attachments/assets/212cad33-346c-42f6-b467-12fa12d92478" />
+
+
+---
+
 ## 🟣 TryHackMe
 
 | Máquina | OS | Dificultad | Estado |
