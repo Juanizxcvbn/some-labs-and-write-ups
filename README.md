@@ -1,3 +1,4 @@
+<img width="480" height="270" alt="gif-footer gif" src="https://github.com/user-attachments/assets/9d214547-2ab4-4b82-ad12-15df368e5d09" />
 # 🛡️ Labs & Write-ups
 <img width="959" height="533" alt="image" src="https://github.com/user-attachments/assets/57e0065d-8ebf-4a21-9868-e9e206e7b98c" />
 <img width="944" height="678" alt="image" src="https://github.com/user-attachments/assets/7645a1b4-cd09-4629-a72a-40a2346d8866" />
@@ -103,4 +104,6 @@ GitHub: [@Juanizxcvbn](https://github.com/Juanizxcvbn)
 ---
 
 *Hecho con 🧠 y mucho ☕*
-https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnZnY3JncmRmY24wb3dpaDNnaDd6enVoN3lqaWVubm91aGZjdXR4aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LgpTnuSMkbHoZZ7PID/giphy.gif
+<p align="center">
+  <img src="assets/gif-footer.gif" alt="Cyber GIF" width="600">
+</p>
