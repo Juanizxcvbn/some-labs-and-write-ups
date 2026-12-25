@@ -8,6 +8,8 @@ Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox,
 ![PNPT](https://img.shields.io/badge/PNPT-8B0000?style=for-the-badge)
 
 > ⚠️ **Aviso:** Todos los writeups son con fines educativos y de portafolio personal. Las flags y soluciones de máquinas activas de HTB/THM están redactadas o censuradas según sus políticas.
+<img width="953" height="540" alt="image" src="https://github.com/user-attachments/assets/ab4cb565-b2c1-475d-8c87-8e400f65d2ec" />
+<img width="947" height="529" alt="image" src="https://github.com/user-attachments/assets/4a1770d9-72b3-40f8-a8a3-ed293ec5eb32" />
 
 ---
 
