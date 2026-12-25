@@ -1,3 +1,5 @@
+# 🛡️ Labs & Write-ups
+
 Colección de labs, máquinas y writeups de ciberseguridad ofensiva: HackTheBox, TryHackMe, eJPTv2, PNPT y máquinas propias.
 
 ![HTB](https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
